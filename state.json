@@ -400,15 +400,6 @@
  },
  "queue": [
   {
-   "id": "9db0d01e9839003c",
-   "cfg": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
-   "ping": 218,
-   "best": 215,
-   "score": 97,
-   "stability": 100,
-   "ts": 1796198444.3537257
-  },
-  {
    "id": "0978eddee694ac2b",
    "cfg": "vless://d2a39c91-6297-409b-ac80-004f90faa2e9@hiccuped-tacos.sports-streams.org:443?pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&fp=chrome&security=reality&sni=repost.uz&flow=xtls-rprx-vision&type=tcp&headerType=none&encryption=none#",
    "ping": 246,
@@ -533,15 +524,6 @@
    "score": 95,
    "stability": 100,
    "ts": 1796198444.3537257
-  },
-  {
-   "id": "46f2008a84ccc8c4",
-   "cfg": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.98:23576?encryption=none&flow=xtls-rprx-vision&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=tcp#",
-   "ping": 400,
-   "best": 398,
-   "score": 95,
-   "stability": 100,
-   "ts": 1796184043.3510857
   },
   {
    "id": "d666e06298f7373e",
@@ -10291,6 +10273,16 @@
    "stability": 100,
    "country": "United States",
    "repost_count": 0
+  },
+  "9db0d01e9839003c": {
+   "cfg": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 2826,
+   "ts": 1796207444.2982368,
+   "ping": 168,
+   "score": 98,
+   "stability": 100,
+   "country": "United States",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -10683,7 +10675,7 @@
   "15.204.97.219": {
    "cc": "US",
    "name": "United States",
-   "ts": 1794715244.18717
+   "ts": 1796207443.631424
   },
   "15.204.97.206": {
    "cc": "US",
@@ -13105,7 +13097,7 @@
   "date": "2026-12-02",
   "fetched": 81,
   "healthy": 65,
-  "posted": 22,
+  "posted": 23,
   "removed": 0,
   "published_scores": [
    97,
@@ -13129,11 +13121,12 @@
    96,
    97,
    97,
+   98,
    98
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796205641.8991015,
+ "last_auto_post": 1796207439.3217807,
  "last_auto_clean": 1796198472.2842753,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -13149,10 +13142,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 26760,
+   "fetched": 26835,
    "healthy": 1671,
    "failed": 20,
-   "runs": 518
+   "runs": 519
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -13161,38 +13154,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 9956,
+   "fetched": 9972,
    "healthy": 20,
    "failed": 1,
-   "runs": 514
+   "runs": 515
   },
   "configx2ray": {
-   "fetched": 11613,
+   "fetched": 11631,
    "healthy": 36,
    "failed": 1,
-   "runs": 514
+   "runs": 515
   }
  },
  "source_stats": {
   "chillguy_vpn": {
    "fetched": 75,
-   "healthy": 6,
+   "healthy": 0,
    "ok": true,
-   "ts": 1796205642,
+   "ts": 1796207440,
    "error": ""
   },
   "zibanabz": {
    "fetched": 16,
    "healthy": 0,
    "ok": true,
-   "ts": 1796205643,
+   "ts": 1796207441,
    "error": ""
   },
   "configx2ray": {
    "fetched": 18,
    "healthy": 0,
    "ok": true,
-   "ts": 1796205643,
+   "ts": 1796207441,
    "error": ""
   }
  }
