@@ -554,18 +554,11 @@
   "217738504a75e6e4": 1796299247.738855,
   "445879d426b82c2d": 1796299247.738855,
   "a124d6b4452654fd": 1796299247.738855,
-  "f7a924ebafd06c48": 1796299247.738855
+  "f7a924ebafd06c48": 1796299247.738855,
+  "a874d00beb54bd67": 1796301037.5612662,
+  "24aba72056b4f861": 1796301037.5612662
  },
  "queue": [
-  {
-   "id": "22c1a3871e050552",
-   "cfg": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=%2F%3FTelegram---V2ray_confiig---V2ray_confiig---V2ray_confiig---V2ray_confiig&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#",
-   "ping": 232,
-   "best": 174,
-   "score": 97,
-   "stability": 100,
-   "ts": 1796299247.738855
-  },
   {
    "id": "b562aa3e8a02f3c4",
    "cfg": "vless://db0e1ba3-a51d-45f2-8ae2-ae3cb8f55aa8@xray1-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#",
@@ -916,6 +909,15 @@
    "score": 92,
    "stability": 100,
    "ts": 1796295644.927916
+  },
+  {
+   "id": "a874d00beb54bd67",
+   "cfg": "vmess://eyJhZGQiOiAicGlzaGFtYmFrdS5ob3Jtb3ptb2JpbGUxMC5pciIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiYTEyM2M3ZmQtMDBhOS00MzA5LThiZDgtZDM4NmE5MDE3MDMyIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiNDI4MzAiLCAicHMiOiAiXHVkODNkXHVkZDM1QGNoaWxsZ3V5X3ZwbiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=",
+   "ping": 635,
+   "best": 617,
+   "score": 92,
+   "stability": 100,
+   "ts": 1796301037.5612662
   },
   {
    "id": "ec8328a4fd750a9c",
@@ -10939,6 +10941,16 @@
    "stability": 100,
    "country": "Canada",
    "repost_count": 0
+  },
+  "22c1a3871e050552": {
+   "cfg": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=%2F%3FTelegram---V2ray_confiig---V2ray_confiig---V2ray_confiig---V2ray_confiig&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 2859,
+   "ts": 1796301053.3358421,
+   "ping": 78,
+   "score": 99,
+   "stability": 100,
+   "country": "United States",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -13796,9 +13808,9 @@
  },
  "stats": {
   "date": "2026-12-03",
-  "fetched": 135,
-  "healthy": 98,
-  "posted": 14,
+  "fetched": 137,
+  "healthy": 99,
+  "posted": 15,
   "removed": 0,
   "published_scores": [
    98,
@@ -13814,11 +13826,12 @@
    97,
    99,
    96,
+   99,
    99
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796299247.7156115,
+ "last_auto_post": 1796301037.5400743,
  "last_auto_clean": 1796297481.0020766,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -13834,10 +13847,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 28493,
-   "healthy": 1780,
+   "fetched": 28570,
+   "healthy": 1781,
    "failed": 20,
-   "runs": 549
+   "runs": 550
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -13846,38 +13859,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 10416,
+   "fetched": 10429,
    "healthy": 20,
    "failed": 1,
-   "runs": 545
+   "runs": 546
   },
   "configx2ray": {
-   "fetched": 12360,
+   "fetched": 12385,
    "healthy": 40,
    "failed": 1,
-   "runs": 545
+   "runs": 546
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 80,
-   "healthy": 11,
+   "fetched": 77,
+   "healthy": 1,
    "ok": true,
-   "ts": 1796299248,
+   "ts": 1796301038,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796299249,
+   "ts": 1796301039,
    "error": ""
   },
   "configx2ray": {
    "fetched": 25,
    "healthy": 0,
    "ok": true,
-   "ts": 1796299250,
+   "ts": 1796301039,
    "error": ""
   }
  }
