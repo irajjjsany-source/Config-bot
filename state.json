@@ -693,7 +693,8 @@
   "865ed5e45bc68645": 1796349642.577621,
   "435d205af9cc3a3e": 1796349642.577621,
   "fb5508c9dc38ae01": 1796349642.577621,
-  "369a28e63fbbb747": 1796351435.6570575
+  "369a28e63fbbb747": 1796351435.6570575,
+  "365a9d81f36f14f5": 1796360443.607775
  },
  "queue": [],
  "posted": {
@@ -10860,6 +10861,16 @@
    "stability": 67,
    "country": "Russia",
    "repost_count": 0
+  },
+  "365a9d81f36f14f5": {
+   "cfg": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 2892,
+   "ts": 1796360450.9128463,
+   "ping": 496,
+   "score": 94,
+   "stability": 100,
+   "country": "Singapore",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -13772,9 +13783,9 @@
  },
  "stats": {
   "date": "2026-12-04",
-  "fetched": 7,
-  "healthy": 5,
-  "posted": 9,
+  "fetched": 8,
+  "healthy": 6,
+  "posted": 10,
   "removed": 0,
   "published_scores": [
    72,
@@ -13785,11 +13796,12 @@
    100,
    87,
    95,
-   39
+   39,
+   94
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796358636.9876075,
+ "last_auto_post": 1796360443.5883422,
  "last_auto_clean": 1796341529.1893053,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -13805,10 +13817,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 30421,
-   "healthy": 1864,
+   "fetched": 30464,
+   "healthy": 1865,
    "failed": 20,
-   "runs": 583
+   "runs": 584
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -13817,38 +13829,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 10846,
+   "fetched": 10859,
    "healthy": 20,
    "failed": 1,
-   "runs": 579
+   "runs": 580
   },
   "configx2ray": {
-   "fetched": 13111,
+   "fetched": 13136,
    "healthy": 40,
    "failed": 1,
-   "runs": 579
+   "runs": 580
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 49,
-   "healthy": 0,
+   "fetched": 43,
+   "healthy": 1,
    "ok": true,
-   "ts": 1796358637,
+   "ts": 1796360444,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796358638,
+   "ts": 1796360445,
    "error": ""
   },
   "configx2ray": {
    "fetched": 25,
    "healthy": 0,
    "ok": true,
-   "ts": 1796358638,
+   "ts": 1796360446,
    "error": ""
   }
  }
