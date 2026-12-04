@@ -614,7 +614,13 @@
   "f880dcc4904f68d3": 1796382052.1728535,
   "9138108ab4e2710a": 1796382052.1728535,
   "759797f516f7061a": 1796382052.1728535,
-  "b9367166e42a110e": 1796382052.1728535
+  "b9367166e42a110e": 1796382052.1728535,
+  "cf73f31a83e075fa": 1796383837.6654193,
+  "c794c8c5dd35a4af": 1796383837.6654193,
+  "0e9b46e54d24e765": 1796383837.6654193,
+  "d7703494ea11c6f4": 1796383837.6654193,
+  "3aaec8409ce9d792": 1796383837.6654193,
+  "307775a99b01a508": 1796383837.6654193
  },
  "queue": [
   {
@@ -625,6 +631,15 @@
    "score": 97,
    "stability": 100,
    "ts": 1796380245.9278386
+  },
+  {
+   "id": "3aaec8409ce9d792",
+   "cfg": "vmess://eyJhZGQiOiAiVHJhZmlrLmhlcmRvLmlyIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIlRyYWZpay5oZXJkby5pciIsICJpZCI6ICI2MjQ1ZGYwMy0zZGIxLTRkMjgtYTgwOC03NWZjZjY3OTc4YTIiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMzk1MzkiLCAicHMiOiAiXHVkODNkXHVkZDM1QGNoaWxsZ3V5X3ZwbiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9",
+   "ping": 414,
+   "best": 297,
+   "score": 95,
+   "stability": 100,
+   "ts": 1796383837.6654193
   },
   {
    "id": "29efe29b60b5209f",
@@ -742,6 +757,15 @@
    "score": 88,
    "stability": 100,
    "ts": 1796369438.548999
+  },
+  {
+   "id": "0e9b46e54d24e765",
+   "cfg": "vless://bf7201b3-b159-4d9d-b519-6078a1c6f2f1@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&security=reality&path=%2F&host=www.gr-cdn.com&mode=auto&sni=www.gr-cdn.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#",
+   "ping": 996,
+   "best": 994,
+   "score": 87,
+   "stability": 100,
+   "ts": 1796383837.6654193
   },
   {
    "id": "e269ce3f51450a40",
@@ -11103,6 +11127,16 @@
    "stability": 100,
    "country": "United States",
    "repost_count": 0
+  },
+  "c794c8c5dd35a4af": {
+   "cfg": "vmess://eyJ2IjogIjIiLCAicHMiOiAiQGsyZ3VhcmQgINis2YjbjNmGINi02Ygg8J+RiPCfj7siLCAiYWRkIjogIjM4LjExMC4xLjI0NiIsICJwb3J0IjogIjE4MDAwIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAibm9uZSIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9",
+   "msg": 2904,
+   "ts": 1796383857.3166811,
+   "ping": 106,
+   "score": 99,
+   "stability": 100,
+   "country": "United States",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -12885,7 +12919,7 @@
   "38.110.1.246": {
    "cc": "US",
    "name": "United States",
-   "ts": 1794816052.3336148
+   "ts": 1796383856.3249779
   },
   "47.251.25.74": {
    "cc": "US",
@@ -14050,9 +14084,9 @@
  },
  "stats": {
   "date": "2026-12-04",
-  "fetched": 57,
-  "healthy": 38,
-  "posted": 21,
+  "fetched": 63,
+  "healthy": 41,
+  "posted": 22,
   "removed": 0,
   "published_scores": [
    72,
@@ -14075,11 +14109,12 @@
    95,
    71,
    99,
-   97
+   97,
+   99
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796382052.1582558,
+ "last_auto_post": 1796383837.6435735,
  "last_auto_clean": 1796364046.2771168,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -14095,10 +14130,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 30976,
-   "healthy": 1892,
-   "failed": 21,
-   "runs": 596
+   "fetched": 31032,
+   "healthy": 1895,
+   "failed": 22,
+   "runs": 597
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -14107,38 +14142,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 11015,
+   "fetched": 11028,
    "healthy": 20,
    "failed": 1,
-   "runs": 592
+   "runs": 593
   },
   "configx2ray": {
-   "fetched": 13373,
+   "fetched": 13389,
    "healthy": 45,
    "failed": 1,
-   "runs": 592
+   "runs": 593
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 53,
+   "fetched": 56,
    "healthy": 3,
    "ok": true,
-   "ts": 1796382053,
+   "ts": 1796383838,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796382054,
+   "ts": 1796383839,
    "error": ""
   },
   "configx2ray": {
    "fetched": 16,
    "healthy": 0,
    "ok": true,
-   "ts": 1796382055,
+   "ts": 1796383840,
    "error": ""
   }
  }
