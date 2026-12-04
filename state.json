@@ -1,17 +1,5 @@
 {
  "seen": {
-  "9d622a20882fd4ff": 1796113839.0266855,
-  "7ef45e970c35177d": 1796113839.0266855,
-  "45f623e9334c9b68": 1796113839.0266855,
-  "3c5876d0a68dee10": 1796113839.0266855,
-  "523c0621aa3a11c8": 1796113839.0266855,
-  "66bda7b3d32b5c22": 1796113839.0266855,
-  "6a16751bde25929a": 1796113839.0266855,
-  "00103ba975b5dcab": 1796113839.0266855,
-  "420ebd79f7a96c44": 1796113839.0266855,
-  "c2e0c0fa164228eb": 1796113839.0266855,
-  "30cc50b96884a60b": 1796113839.0266855,
-  "d7703494ea11c6f4": 1796113839.0266855,
   "60041cbcbb2ae4a9": 1796115646.114639,
   "56425ecd1c784755": 1796115646.114639,
   "6f058b03f5859ae9": 1796115646.114639,
@@ -643,18 +631,11 @@
   "75f8da47a81ddc1a": 1796371248.658763,
   "ed92af6c52ac87f3": 1796371248.658763,
   "bde5a9b853a7e42b": 1796371248.658763,
-  "6c3437a2ba120398": 1796371248.658763
+  "6c3437a2ba120398": 1796371248.658763,
+  "e0474992e894bdf2": 1796373040.761046,
+  "05d64793072b0e27": 1796373040.761046
  },
  "queue": [
-  {
-   "id": "140e5df0071de085",
-   "cfg": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#https://t.me/ConfigX2ray",
-   "ping": 329,
-   "best": 322,
-   "score": 96,
-   "stability": 100,
-   "ts": 1796369438.548999
-  },
   {
    "id": "75f8da47a81ddc1a",
    "cfg": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@177.3.216.57:443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#",
@@ -708,6 +689,15 @@
    "score": 92,
    "stability": 100,
    "ts": 1796371248.658763
+  },
+  {
+   "id": "e0474992e894bdf2",
+   "cfg": "vless://ab00bd74-815f-4199-96aa-8e726317d77f@panel.jorvexo.ir:1152?encryption=none&type=xhttp&mode=auto&path=%2F&extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&security=reality&fp=chrome&sni=in.tradingview.com&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&sid=ead6bdba606219a2&spx=%2F#",
+   "ping": 727,
+   "best": 600,
+   "score": 91,
+   "stability": 100,
+   "ts": 1796373040.761046
   },
   {
    "id": "d5cfae16226a3839",
@@ -10991,6 +10981,16 @@
    "stability": 100,
    "country": "Canada",
    "repost_count": 0
+  },
+  "140e5df0071de085": {
+   "cfg": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 2898,
+   "ts": 1796373073.2340944,
+   "ping": 467,
+   "score": 94,
+   "stability": 100,
+   "country": "Switzerland",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -13919,13 +13919,18 @@
    "cc": "DE",
    "name": "Germany",
    "ts": 1796369447.1974845
+  },
+  "79.127.184.104": {
+   "cc": "CH",
+   "name": "Switzerland",
+   "ts": 1796373072.142648
   }
  },
  "stats": {
   "date": "2026-12-04",
-  "fetched": 29,
-  "healthy": 23,
-  "posted": 15,
+  "fetched": 31,
+  "healthy": 24,
+  "posted": 16,
   "removed": 0,
   "published_scores": [
    72,
@@ -13942,11 +13947,12 @@
    93,
    94,
    97,
-   100
+   100,
+   94
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796371248.6375399,
+ "last_auto_post": 1796373040.7466223,
  "last_auto_clean": 1796364046.2771168,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -13962,10 +13968,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 30705,
-   "healthy": 1878,
-   "failed": 20,
-   "runs": 590
+   "fetched": 30744,
+   "healthy": 1879,
+   "failed": 21,
+   "runs": 591
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -13974,38 +13980,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 10937,
+   "fetched": 10950,
    "healthy": 20,
    "failed": 1,
-   "runs": 586
+   "runs": 587
   },
   "configx2ray": {
-   "fetched": 13277,
+   "fetched": 13293,
    "healthy": 44,
    "failed": 1,
-   "runs": 586
+   "runs": 587
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 37,
-   "healthy": 4,
+   "fetched": 39,
+   "healthy": 1,
    "ok": true,
-   "ts": 1796371249,
+   "ts": 1796373041,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796371250,
+   "ts": 1796373042,
    "error": ""
   },
   "configx2ray": {
    "fetched": 16,
    "healthy": 0,
    "ok": true,
-   "ts": 1796371250,
+   "ts": 1796373043,
    "error": ""
   }
  }
