@@ -666,24 +666,6 @@
  },
  "queue": [
   {
-   "id": "c952ce7096fd26f7",
-   "cfg": "vless://1a6063be-dacc-484b-aa0f-42e91e3df5bd@89.105.208.118:2083?path=%2Fvless-ws%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=onecloudstream.com#",
-   "ping": 546,
-   "best": 536,
-   "score": 93,
-   "stability": 100,
-   "ts": 1796493642.6501808
-  },
-  {
-   "id": "357bb1cf48eab166",
-   "cfg": "vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&security=reality&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15#",
-   "ping": 555,
-   "best": 519,
-   "score": 93,
-   "stability": 100,
-   "ts": 1796493642.6501808
-  },
-  {
    "id": "7fc26d9095d64f0c",
    "cfg": "vless://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#",
    "ping": 667,
@@ -11964,6 +11946,16 @@
    "stability": 100,
    "country": "South Korea",
    "repost_count": 0
+  },
+  "357bb1cf48eab166": {
+   "cfg": "vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&security=reality&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 2980,
+   "ts": 1796513473.9510007,
+   "ping": 565,
+   "score": 93,
+   "stability": 100,
+   "country": "Lithuania",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -15062,13 +15054,18 @@
    "cc": "KR",
    "name": "South Korea",
    "ts": 1796511656.3344135
+  },
+  "lt.glassgrove.cloud": {
+   "cc": "LT",
+   "name": "Lithuania",
+   "ts": 1796513473.2140262
   }
  },
  "stats": {
   "date": "2026-12-05",
   "fetched": 195,
   "healthy": 129,
-  "posted": 48,
+  "posted": 49,
   "removed": 0,
   "published_scores": [
    95,
@@ -15118,11 +15115,12 @@
    95,
    97,
    94,
-   94
+   94,
+   93
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796511646.1756966,
+ "last_auto_post": 1796513441.9455056,
  "last_auto_clean": 1796495471.4037971,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -15138,10 +15136,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 34623,
+   "fetched": 34662,
    "healthy": 2104,
    "failed": 25,
-   "runs": 671
+   "runs": 672
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -15153,13 +15151,13 @@
    "fetched": 11420,
    "healthy": 20,
    "failed": 1,
-   "runs": 667
+   "runs": 668
   },
   "configx2ray": {
-   "fetched": 13946,
+   "fetched": 13955,
    "healthy": 50,
    "failed": 1,
-   "runs": 667
+   "runs": 668
   }
  },
  "source_stats": {
@@ -15167,21 +15165,21 @@
    "fetched": 39,
    "healthy": 0,
    "ok": true,
-   "ts": 1796511647,
+   "ts": 1796513442,
    "error": ""
   },
   "zibanabz": {
    "fetched": 0,
    "healthy": 0,
    "ok": true,
-   "ts": 1796511647,
+   "ts": 1796513443,
    "error": ""
   },
   "configx2ray": {
    "fetched": 9,
    "healthy": 0,
    "ok": true,
-   "ts": 1796511648,
+   "ts": 1796513444,
    "error": ""
   }
  }
