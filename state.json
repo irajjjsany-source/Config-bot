@@ -1,23 +1,5 @@
 {
  "seen": {
-  "72d3e1b5f88306ad": 1796319050.0138516,
-  "f0e62154964fcf65": 1796319050.0138516,
-  "9e59922cce8dff77": 1796319050.0138516,
-  "3dac4f0df4617003": 1796319050.0138516,
-  "b3dec44e7904c0fc": 1796319050.0138516,
-  "f130dec4cb768c1e": 1796319050.0138516,
-  "25341fc2f9fcf4bd": 1796319050.0138516,
-  "3fa99710a9c7598a": 1796319050.0138516,
-  "6054188546c0fa2e": 1796319050.0138516,
-  "b71643b09f04455b": 1796319050.0138516,
-  "949cffbcdf3079e6": 1796319050.0138516,
-  "210afe837b8ce3d9": 1796319050.0138516,
-  "1bd4c599d4ff87e2": 1796319050.0138516,
-  "73d14805563b94b1": 1796319050.0138516,
-  "d12224047692f504": 1796319050.0138516,
-  "03479cce9f2e387a": 1796319050.0138516,
-  "ad3b64e40bd14d6f": 1796319050.0138516,
-  "dfdd729befe2df41": 1796319050.0138516,
   "85dfb8e0394f3417": 1796320853.534813,
   "cd557648059c87cc": 1796320853.534813,
   "64445757a6048d37": 1796320853.534813,
@@ -521,9 +503,20 @@
   "1fee23ce7f04fc7a": 1796574637.4866922,
   "3cf7baa8a6d10cdf": 1796574637.4866922,
   "4027613c2ee87d4e": 1796574637.4866922,
-  "13fd0ba094efe06a": 1796574637.4866922
+  "13fd0ba094efe06a": 1796574637.4866922,
+  "9cf7926335914476": 1796580043.4511719,
+  "0fe846c948ae9ee6": 1796580043.4511719
  },
  "queue": [
+  {
+   "id": "0fe846c948ae9ee6",
+   "cfg": "vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#",
+   "ping": 1379,
+   "best": 457,
+   "score": 82,
+   "stability": 100,
+   "ts": 1796580043.4511719
+  },
   {
    "id": "1fee23ce7f04fc7a",
    "cfg": "vless://f536315a-16db-445b-ae94-a1f7617f1d6e@ssospsll.rovfelo.ir:18191?security=reality&encryption=mlkem768x25519plus.native.0rtt.CevKmAafdHb50L7lv7aSWe3vj9MwzymADbNU7RBIDFU&pbk=xFWNUqNUL_jdxdJB_ZUZ438NiONFTfPj68cj1bYACCw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=graphs.4cdn.de&sid=b8ba623312f2b3f0#",
@@ -11990,6 +11983,16 @@
    "stability": 100,
    "country": "United States",
    "repost_count": 0
+  },
+  "9cf7926335914476": {
+   "cfg": "vless://0014494c-3294-4800-88cd-7a7d9ff7fb9a@167.233.183.188:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.108.112.28.2.clients.your-server.de#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 3010,
+   "ts": 1796580052.7676995,
+   "ping": 405,
+   "score": 95,
+   "stability": 100,
+   "country": "Germany",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -15188,13 +15191,18 @@
    "cc": "US",
    "name": "United States",
    "ts": 1796574663.7577622
+  },
+  "167.233.183.188": {
+   "cc": "DE",
+   "name": "Germany",
+   "ts": 1796580052.0700114
   }
  },
  "stats": {
   "date": "2026-12-06",
-  "fetched": 44,
-  "healthy": 32,
-  "posted": 28,
+  "fetched": 46,
+  "healthy": 34,
+  "posted": 29,
   "removed": 0,
   "published_scores": [
    91,
@@ -15224,11 +15232,12 @@
    81,
    96,
    94,
-   61
+   61,
+   95
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796578236.2477796,
+ "last_auto_post": 1796580043.4268653,
  "last_auto_clean": 1796562927.8402407,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -15244,10 +15253,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 36199,
-   "healthy": 2132,
+   "fetched": 36269,
+   "healthy": 2134,
    "failed": 26,
-   "runs": 709
+   "runs": 710
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -15259,35 +15268,35 @@
    "fetched": 11420,
    "healthy": 20,
    "failed": 1,
-   "runs": 705
+   "runs": 706
   },
   "configx2ray": {
-   "fetched": 14495,
+   "fetched": 14513,
    "healthy": 54,
    "failed": 1,
-   "runs": 705
+   "runs": 706
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 64,
-   "healthy": 0,
+   "fetched": 70,
+   "healthy": 2,
    "ok": true,
-   "ts": 1796578237,
+   "ts": 1796580044,
    "error": ""
   },
   "zibanabz": {
    "fetched": 0,
    "healthy": 0,
    "ok": true,
-   "ts": 1796578237,
+   "ts": 1796580045,
    "error": ""
   },
   "configx2ray": {
    "fetched": 18,
    "healthy": 0,
    "ok": true,
-   "ts": 1796578238,
+   "ts": 1796580045,
    "error": ""
   }
  }
