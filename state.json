@@ -1,12 +1,5 @@
 {
  "seen": {
-  "8d208422febbe71d": 1796477434.9012952,
-  "0af5f2a6860e3302": 1796477434.9012952,
-  "707e79c5a93fb8d7": 1796477434.9012952,
-  "783c56ca4c535f1d": 1796477434.9012952,
-  "6319ef4d5b479119": 1796477434.9012952,
-  "86f2eac64596b90c": 1796477434.9012952,
-  "3ccdc380d9a265c1": 1796477434.9012952,
   "9dd22ce9c9c85ec8": 1796479248.8641946,
   "78ddc231480a6483": 1796479248.8641946,
   "fd72503e7f8ab099": 1796479248.8641946,
@@ -1021,7 +1014,14 @@
   "8a79143cb985a005": 1796734860.5102715,
   "5cf0afd1d073e6ef": 1796734860.5102715,
   "2569309f26048c39": 1796734860.5102715,
-  "c1bc8c6d8953196a": 1796734860.5102715
+  "c1bc8c6d8953196a": 1796734860.5102715,
+  "fe37f20b72557e91": 1796736645.6241872,
+  "7998883c50cd513f": 1796736645.6241872,
+  "63ef06a1d4c847bc": 1796736645.6241872,
+  "53e99f8bf3ff15ff": 1796736645.6241872,
+  "d05a986e54614613": 1796736645.6241872,
+  "8c26fea68bffd569": 1796736645.6241872,
+  "607b07f4a06c7075": 1796736645.6241872
  },
  "queue": [
   {
@@ -1196,15 +1196,6 @@
    "ts": 1796725837.3704681
   },
   {
-   "id": "d6310e37ae5edf59",
-   "cfg": "vmess://eyJhZGQiOiAiZ2Vmb3JjZS1ydHguc2ltcHJvb25saW5lLmJpei50ciIsICJhaWQiOiAiMCIsICJhbHBuIjogImgyLGh0dHAvMS4xIiwgImZwIjogIiIsICJob3N0IjogInNjaG9sYXIuZ29vZ2xlLmNvbSIsICJpZCI6ICIzNjIyZmEzNC0yNDY4LTQzMzUtYmU2Ni01YmVmYzIwZGRlZTAiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAieGh0dHAiLCAicGF0aCI6ICIvP2VkPTI1NjAiLCAicG9ydCI6ICIyODUiLCAicHMiOiAiXHVkODNkXHVkZDM1QGNoaWxsZ3V5X3ZwbiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiYXN1cy1yb2dzdHJpeC5zaW1wcm9vbmxpbmUuYml6LnRyIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInYiOiAiMiJ9",
-   "ping": 368,
-   "best": 298,
-   "score": 95,
-   "stability": 100,
-   "ts": 1796715035.8944616
-  },
-  {
    "id": "0883d1c7d6e32a18",
    "cfg": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3F&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
    "ping": 380,
@@ -1239,15 +1230,6 @@
    "score": 95,
    "stability": 100,
    "ts": 1796731244.689735
-  },
-  {
-   "id": "da1845437e6d3dda",
-   "cfg": "vless://bf8a56f8-f38b-4d7a-8a68-3332fa8a2223@static.220.106.98.91.clients.your-server.de:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.129.175.55.162.clients.your-server.de#",
-   "ping": 403,
-   "best": 308,
-   "score": 95,
-   "stability": 100,
-   "ts": 1796715035.8944616
   },
   {
    "id": "cf5d30e6d1fa2f5d",
@@ -1338,24 +1320,6 @@
    "score": 94,
    "stability": 100,
    "ts": 1796733051.0590467
-  },
-  {
-   "id": "01875d7e2c73378d",
-   "cfg": "vless://9e5c3057-1ee5-420b-9bdf-4d85d4b81790@94.156.117.24:443?mode=auto&security=reality&encryption=none&pbk=H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734&host=www.apple.com&fp=qq&type=xhttp&sni=www.google.com&sid=e4099734fd#",
-   "ping": 485,
-   "best": 339,
-   "score": 94,
-   "stability": 100,
-   "ts": 1796715035.8944616
-  },
-  {
-   "id": "a2aff85600e2ad9e",
-   "cfg": "vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@4263735de24626gem.garluma.ir:3393?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=reality&alpn=h2&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#",
-   "ping": 485,
-   "best": 431,
-   "score": 94,
-   "stability": 100,
-   "ts": 1796715035.8944616
   },
   {
    "id": "869a3bb38f16891e",
@@ -1527,15 +1491,6 @@
    "score": 93,
    "stability": 100,
    "ts": 1796731244.689735
-  },
-  {
-   "id": "9faa2dd6f8560a06",
-   "cfg": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@leviko-us7362.shopingggg.ir:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#",
-   "ping": 548,
-   "best": 309,
-   "score": 93,
-   "stability": 100,
-   "ts": 1796715035.8944616
   },
   {
    "id": "44738ab34967aa56",
@@ -1754,15 +1709,6 @@
    "ts": 1796716845.7850764
   },
   {
-   "id": "1b4a4739ea7f591a",
-   "cfg": "vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?path=%2F&security=tls&encryption=none&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#",
-   "ping": 984,
-   "best": 907,
-   "score": 87,
-   "stability": 100,
-   "ts": 1796715035.8944616
-  },
-  {
    "id": "a23cef955347129e",
    "cfg": "vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#",
    "ping": 1036,
@@ -1790,15 +1736,6 @@
    "ts": 1796731244.689735
   },
   {
-   "id": "55e52d45c14a6653",
-   "cfg": "vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@fi-hel-1.opentun.net:8443?authority=www.bing.com&fp=chrome&mode=gun&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&serviceName=opentun-grpc&sid=be7988e8&sni=www.bing.com&type=grpc#",
-   "ping": 1081,
-   "best": 832,
-   "score": 86,
-   "stability": 100,
-   "ts": 1796715035.8944616
-  },
-  {
    "id": "133541831d391169",
    "cfg": "vless://5ca54660-3238-4e5a-a613-37acc3863014@176.117.107.203:443?security=reality&encryption=none&pbk=kW6_2Df0hXWEu6ke6GMPLJGb0wBnheWjeClsS6kQTkA&headerType=none&fp=chrome&spx=%2Fad5c7886cf0c027&type=tcp&sni=www.goo.gl&sid=417ffc#",
    "ping": 1099,
@@ -1806,6 +1743,15 @@
    "score": 86,
    "stability": 100,
    "ts": 1796729440.3714364
+  },
+  {
+   "id": "63ef06a1d4c847bc",
+   "cfg": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?flow=xtls-rprx-vision&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&security=reality&sid=80658c8c412c90a1&sni=no1.nfnpx.online&type=tcp#",
+   "ping": 341,
+   "best": 338,
+   "score": 84,
+   "stability": 67,
+   "ts": 1796736645.6241872
   },
   {
    "id": "aec8b55c83921e20",
@@ -1995,6 +1941,15 @@
    "score": 55,
    "stability": 100,
    "ts": 1796722238.6334774
+  },
+  {
+   "id": "fe37f20b72557e91",
+   "cfg": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#",
+   "ping": 3076,
+   "best": 361,
+   "score": 48,
+   "stability": 67,
+   "ts": 1796736645.6241872
   },
   {
    "id": "622ca0b07520315e",
@@ -14446,6 +14401,16 @@
    "stability": 100,
    "country": "",
    "repost_count": 0
+  },
+  "53e99f8bf3ff15ff": {
+   "cfg": "vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjMiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiY29tbXVuaXR5LmZhc3RseS5zdGVhbXN0YXRpYy5jb20iLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogIkBrMmd1YXJkICDYrNmI24zZhiDYtNmIIPCfkYjwn4+7IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJjb21tdW5pdHkuZmFzdGx5LnN0ZWFtc3RhdGljLmNvbSIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==",
+   "msg": 3103,
+   "ts": 1796736670.3169777,
+   "ping": 10,
+   "score": 100,
+   "stability": 100,
+   "country": "United States",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -17823,9 +17788,9 @@
  },
  "stats": {
   "date": "2026-12-08",
-  "fetched": 264,
-  "healthy": 182,
-  "posted": 29,
+  "fetched": 271,
+  "healthy": 185,
+  "posted": 30,
   "removed": 0,
   "published_scores": [
    97,
@@ -17856,11 +17821,12 @@
    99,
    99,
    99,
-   99
+   99,
+   100
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796734860.4894931,
+ "last_auto_post": 1796736645.6059833,
  "last_auto_clean": 1796716895.4950418,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -17876,10 +17842,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 42325,
-   "healthy": 2694,
-   "failed": 37,
-   "runs": 801
+   "fetched": 42382,
+   "healthy": 2697,
+   "failed": 38,
+   "runs": 802
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -17888,38 +17854,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 12072,
+   "fetched": 12085,
    "healthy": 22,
    "failed": 2,
-   "runs": 797
+   "runs": 798
   },
   "configx2ray": {
-   "fetched": 16348,
+   "fetched": 16367,
    "healthy": 63,
    "failed": 1,
-   "runs": 797
+   "runs": 798
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 80,
-   "healthy": 5,
+   "fetched": 57,
+   "healthy": 3,
    "ok": true,
-   "ts": 1796734861,
+   "ts": 1796736646,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796734862,
+   "ts": 1796736646,
    "error": ""
   },
   "configx2ray": {
    "fetched": 19,
    "healthy": 0,
    "ok": true,
-   "ts": 1796734863,
+   "ts": 1796736647,
    "error": ""
   }
  }
