@@ -947,18 +947,10 @@
   "6a4a94413ee780fd": 1796719530.9700954,
   "c62f4e14a59deb45": 1796719530.9700954,
   "1ffe48bf75fc797b": 1796719530.9700954,
-  "4d72abc86613571d": 1796719530.9700954
+  "4d72abc86613571d": 1796719530.9700954,
+  "622ca0b07520315e": 1796720445.9135237
  },
  "queue": [
-  {
-   "id": "6ac63d0d3020c96b",
-   "cfg": "vmess://eyJhZGQiOiAiNjcuMjIwLjg1LjQ2IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJcdWQ4M2RcdWRkMzVAY2hpbGxndXlfdnBuIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICI2Ny4yMjAuODUuNDYiLCAidGxzIjogIiIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAidmNuIjogIiJ9",
-   "ping": 134,
-   "best": 130,
-   "score": 98,
-   "stability": 100,
-   "ts": 1796704238.7651732
-  },
   {
    "id": "bac53e82c656e2bd",
    "cfg": "vless://bf30d68e-304a-4b7e-94bd-a8cfeb19402c@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&sni=dl.google.com&type=tcp&flow=xtls-rprx-vision&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#",
@@ -1552,6 +1544,15 @@
    "score": 62,
    "stability": 100,
    "ts": 1796719530.9700954
+  },
+  {
+   "id": "622ca0b07520315e",
+   "cfg": "vmess://eyJhZGQiOiAiMTcyLjY3LjE2MS4xNDQiLCAiYWlkIjogMCwgImhvc3QiOiAidjJyYXkxLmRvemFwcC54eXoiLCAiaWQiOiAiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9sTW5zWlVONC8iLCAicG9ydCI6IDg0NDMsICJwcyI6ICJcdWQ4M2RcdWRkMzVAY2hpbGxndXlfdnBuIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=",
+   "ping": 3137,
+   "best": 1274,
+   "score": 48,
+   "stability": 67,
+   "ts": 1796720445.9135237
   },
   {
    "id": "8781b1db900c12e6",
@@ -13913,6 +13914,16 @@
    "stability": 100,
    "country": "United States",
    "repost_count": 0
+  },
+  "6ac63d0d3020c96b": {
+   "cfg": "vmess://eyJhZGQiOiAiNjcuMjIwLjg1LjQ2IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJAazJndWFyZCAg2KzZiNuM2YYg2LTZiCDwn5GI8J+PuyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiNjcuMjIwLjg1LjQ2IiwgInRscyI6ICIiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==",
+   "msg": 3094,
+   "ts": 1796720474.7609136,
+   "ping": 1715,
+   "score": 78,
+   "stability": 100,
+   "country": "United States",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -17290,9 +17301,9 @@
  },
  "stats": {
   "date": "2026-12-08",
-  "fetched": 133,
-  "healthy": 88,
-  "posted": 20,
+  "fetched": 134,
+  "healthy": 89,
+  "posted": 21,
   "removed": 0,
   "published_scores": [
    97,
@@ -17314,11 +17325,12 @@
    99,
    80,
    98,
-   97
+   97,
+   78
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796719530.8024423,
+ "last_auto_post": 1796720445.8859787,
  "last_auto_clean": 1796716895.4950418,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -17334,10 +17346,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 41597,
-   "healthy": 2600,
+   "fetched": 41673,
+   "healthy": 2601,
    "failed": 34,
-   "runs": 792
+   "runs": 793
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -17346,38 +17358,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 11955,
+   "fetched": 11968,
    "healthy": 22,
    "failed": 2,
-   "runs": 788
+   "runs": 789
   },
   "configx2ray": {
-   "fetched": 16123,
+   "fetched": 16151,
    "healthy": 63,
    "failed": 1,
-   "runs": 788
+   "runs": 789
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 77,
-   "healthy": 4,
+   "fetched": 76,
+   "healthy": 1,
    "ok": true,
-   "ts": 1796719532,
+   "ts": 1796720446,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796719533,
+   "ts": 1796720447,
    "error": ""
   },
   "configx2ray": {
    "fetched": 28,
    "healthy": 0,
    "ok": true,
-   "ts": 1796719533,
+   "ts": 1796720448,
    "error": ""
   }
  }
