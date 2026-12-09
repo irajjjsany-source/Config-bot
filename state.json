@@ -1,7 +1,5 @@
 {
  "seen": {
-  "36d9ef41cc3811dc": 1796560234.9458952,
-  "c3cb54fd18b8c719": 1796560234.9458952,
   "48fcde4c3695e9ea": 1796563836.1521463,
   "107d203caf14c95f": 1796563836.1521463,
   "327aeb9e65f9a5cf": 1796563836.1521463,
@@ -1231,7 +1229,12 @@
   "8b70ce05ff176771": 1796817647.5959175,
   "e0b4507f314abbe7": 1796817647.5959175,
   "76de7c10b792a97d": 1796817647.5959175,
-  "cda2e50859f1a983": 1796817647.5959175
+  "cda2e50859f1a983": 1796817647.5959175,
+  "c3cb54fd18b8c719": 1796819436.6245372,
+  "43beabe9742a900f": 1796819436.6245372,
+  "c92cfef92013fe10": 1796819436.6245372,
+  "2c89d584c16756ab": 1796819436.6245372,
+  "8f638482f0aa0ef2": 1796819436.6245372
  },
  "queue": [
   {
@@ -1359,6 +1362,15 @@
    "score": 94,
    "stability": 100,
    "ts": 1796806845.7871096
+  },
+  {
+   "id": "c92cfef92013fe10",
+   "cfg": "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@mcde.67resserv67.info:443?fp=firefox&type=tcp&pbk=4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE&encryption=none&flow=xtls-rprx-vision&security=reality&spx=%2F&headerType=none&sni=mcde.67resserv67.info&sid=29455a3a790acbd0#",
+   "ping": 437,
+   "best": 387,
+   "score": 94,
+   "stability": 100,
+   "ts": 1796819436.6245372
   },
   {
    "id": "4520772ae92d5973",
@@ -1710,6 +1722,15 @@
    "score": 71,
    "stability": 100,
    "ts": 1796812240.5352643
+  },
+  {
+   "id": "c3cb54fd18b8c719",
+   "cfg": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de01.dynv6.net:443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&host=%2F%3FTelegram---V2ray_confiig---V2ray_confiig---V2ray_confiig---V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#",
+   "ping": 2721,
+   "best": 450,
+   "score": 65,
+   "stability": 100,
+   "ts": 1796819436.6245372
   },
   {
    "id": "de700846cf760ea4",
@@ -14667,6 +14688,16 @@
    "stability": 100,
    "country": "United States",
    "repost_count": 0
+  },
+  "8f638482f0aa0ef2": {
+   "cfg": "vless://399c9cc0-6b40-4e09-a1c6-be1aaecedbfe@82.139.242.104:35738?security=reality&encryption=none&pbk=CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ebay.com#%40k2guard%20%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%F0%9F%91%88%F0%9F%8F%BB",
+   "msg": 3150,
+   "ts": 1796819456.8904603,
+   "ping": 289,
+   "score": 96,
+   "stability": 100,
+   "country": "Germany",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -18109,9 +18140,9 @@
  },
  "stats": {
   "date": "2026-12-09",
-  "fetched": 135,
-  "healthy": 86,
-  "posted": 25,
+  "fetched": 140,
+  "healthy": 89,
+  "posted": 26,
   "removed": 0,
   "published_scores": [
    96,
@@ -18138,11 +18169,12 @@
    99,
    98,
    97,
-   95
+   95,
+   96
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796817647.5688035,
+ "last_auto_post": 1796819436.6003842,
  "last_auto_clean": 1796805934.6321287,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -18158,10 +18190,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 45213,
-   "healthy": 2890,
+   "fetched": 45287,
+   "healthy": 2893,
    "failed": 44,
-   "runs": 848
+   "runs": 849
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -18170,38 +18202,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 12766,
+   "fetched": 12779,
    "healthy": 24,
    "failed": 2,
-   "runs": 844
+   "runs": 845
   },
   "configx2ray": {
-   "fetched": 17189,
+   "fetched": 17195,
    "healthy": 64,
    "failed": 1,
-   "runs": 844
+   "runs": 845
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 72,
-   "healthy": 7,
+   "fetched": 74,
+   "healthy": 3,
    "ok": true,
-   "ts": 1796817648,
+   "ts": 1796819437,
    "error": ""
   },
   "zibanabz": {
    "fetched": 13,
    "healthy": 0,
    "ok": true,
-   "ts": 1796817649,
+   "ts": 1796819437,
    "error": ""
   },
   "configx2ray": {
    "fetched": 6,
    "healthy": 0,
    "ok": true,
-   "ts": 1796817650,
+   "ts": 1796819438,
    "error": ""
   }
  }
