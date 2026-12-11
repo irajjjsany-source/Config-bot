@@ -1254,7 +1254,24 @@
   "89edf05fe4e4ff24": 1796990455.27534,
   "8ac553faf655ed0d": 1796990455.27534,
   "0c45f30d859a390a": 1796990455.27534,
-  "22ea4cfb9eb50825": 1796990455.27534
+  "22ea4cfb9eb50825": 1796990455.27534,
+  "62333a10fd088f27": 1796992240.995371,
+  "8d61427efde88f48": 1796992240.995371,
+  "d8aced7714bb06af": 1796992240.995371,
+  "ea8d952560ad5c17": 1796992240.995371,
+  "e42bea03c5047332": 1796992240.995371,
+  "c5d5c827fc16b471": 1796992240.995371,
+  "070092eadc51ac93": 1796992240.995371,
+  "62af575893f14952": 1796992240.995371,
+  "a1e994cec2a2fb56": 1796992240.995371,
+  "2bad89e409c80ffe": 1796992240.995371,
+  "55d8fa305e212028": 1796992240.995371,
+  "15429aacb61742fa": 1796992240.995371,
+  "6ba5e6164ebe628b": 1796992240.995371,
+  "3b926f04c6d71e97": 1796992240.995371,
+  "49276c0c502c05de": 1796992240.995371,
+  "53052ae4be9654f7": 1796992240.995371,
+  "13f4469502056ff9": 1796992240.995371
  },
  "queue": [
   {
@@ -1481,6 +1498,15 @@
    "score": 93,
    "stability": 100,
    "ts": 1796990455.27534
+  },
+  {
+   "id": "6ba5e6164ebe628b",
+   "cfg": "vmess://eyJhZGQiOiAiNjIuOTMuMTY2LjE4NCIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTI3MCIsICJwcyI6ICJcdWQ4M2RcdWRkMzVAY2hpbGxndXlfdnBuIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9",
+   "ping": 511,
+   "best": 503,
+   "score": 93,
+   "stability": 100,
+   "ts": 1796992240.995371
   },
   {
    "id": "e76b105d0ac29788",
@@ -15914,6 +15940,16 @@
    "stability": 100,
    "country": "United States",
    "repost_count": 0
+  },
+  "53052ae4be9654f7": {
+   "cfg": "vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjQ5IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImNwIjogIiIsICJjcyI6ICIiLCAiZGlhbE1vZGUiOiAiIiwgImVzciI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTI3MCIsICJwcyI6ICJAazJndWFyZCAg2KzZiNuM2YYg2LTZiCDwn5GI8J+PuyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0dXQiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9",
+   "msg": 3248,
+   "ts": 1796992279.6555822,
+   "ping": 195,
+   "score": 97,
+   "stability": 100,
+   "country": "United States",
+   "repost_count": 0
   }
  },
  "once_cleanup_15d_done": true,
@@ -19582,13 +19618,18 @@
    "cc": "NL",
    "name": "The Netherlands",
    "ts": 1796988659.0561426
+  },
+  "67.220.95.49": {
+   "cc": "US",
+   "name": "United States",
+   "ts": 1796992278.6973248
   }
  },
  "stats": {
   "date": "2026-12-11",
-  "fetched": 224,
-  "healthy": 124,
-  "posted": 25,
+  "fetched": 241,
+  "healthy": 126,
+  "posted": 26,
   "removed": 0,
   "published_scores": [
    96,
@@ -19615,11 +19656,12 @@
    99,
    95,
    96,
-   100
+   100,
+   97
   ]
  },
  "auto_enabled": true,
- "last_auto_post": 1796990455.252744,
+ "last_auto_post": 1796992240.9690223,
  "last_auto_clean": 1796983340.3353288,
  "admin_settings": {},
  "telegram_update_offset": 690561707,
@@ -19635,10 +19677,10 @@
  },
  "source_history": {
   "chillguy_vpn": {
-   "fetched": 51231,
-   "healthy": 3442,
-   "failed": 67,
-   "runs": 946
+   "fetched": 51310,
+   "healthy": 3444,
+   "failed": 68,
+   "runs": 947
   },
   "radikal_verified": {
    "fetched": 5239,
@@ -19647,38 +19689,38 @@
    "runs": 4
   },
   "zibanabz": {
-   "fetched": 13923,
+   "fetched": 13935,
    "healthy": 24,
    "failed": 2,
-   "runs": 942
+   "runs": 943
   },
   "configx2ray": {
-   "fetched": 18017,
+   "fetched": 18037,
    "healthy": 64,
    "failed": 1,
-   "runs": 942
+   "runs": 943
   }
  },
  "source_stats": {
   "chillguy_vpn": {
-   "fetched": 86,
-   "healthy": 23,
+   "fetched": 79,
+   "healthy": 2,
    "ok": true,
-   "ts": 1796990456,
+   "ts": 1796992242,
    "error": ""
   },
   "zibanabz": {
    "fetched": 12,
    "healthy": 0,
    "ok": true,
-   "ts": 1796990458,
+   "ts": 1796992243,
    "error": ""
   },
   "configx2ray": {
    "fetched": 20,
    "healthy": 0,
    "ok": true,
-   "ts": 1796990459,
+   "ts": 1796992244,
    "error": ""
   }
  }
